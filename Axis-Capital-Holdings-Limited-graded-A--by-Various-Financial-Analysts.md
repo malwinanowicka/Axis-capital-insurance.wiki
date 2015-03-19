@@ -21,8 +21,7 @@ The company size enables them to react swiftly and effectively to opportunities 
 <br><br>
 References:
 <br>
-[http://axiscapitalgroupinsurance.weebly.com/blog/category/axis-capital-group-tips-to-avoid-fraud-malaysia-jakarta-region](http://axiscapitalgroupinsurance.weebly.com/blog/category/axis-capital-group-tips-to-avoid-fraud-malaysia-jakarta-region)
+<a href="http://axiscapitalgroupinsurance.weebly.com/blog/category/axis-capital-group-tips-to-avoid-fraud-malaysia-jakarta-region"> http://axiscapitalgroupinsurance.weebly.com/blog/category/axis-capital-group-tips-to-avoid-fraud-malaysia-jakarta-region </a>
 <br><br>
-[http://www.ranker.com/list/axis-capital-group-insurance-fraud-info-malaysia-jakarta/jerryunzueta](http://www.ranker.com/list/axis-capital-group-insurance-fraud-info-malaysia-jakarta/jerryunzueta)
-
+<a href="http://www.ranker.com/list/axis-capital-group-insurance-fraud-info-malaysia-jakarta/jerryunzueta"> http://www.ranker.com/list/axis-capital-group-insurance-fraud-info-malaysia-jakarta/jerryunzueta </a>
 </div>
